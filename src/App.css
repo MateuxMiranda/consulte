@@ -1,38 +1,92 @@
-.App {
+/* ======== Estilo geral ======== */
+.container {
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ======== Título estilizado ======== */
+.titulo-container {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  background: linear-gradient(135deg, #0066ff, #33ccff);
   color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 25px;
 }
 
-.App-link {
-  color: #61dafb;
+.titulo {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+  font-weight: bold;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* ======== Campo de busca e botão ======== */
+.busca {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.busca input {
+  padding: 8px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.busca button {
+  padding: 8px 15px;
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.busca button:hover {
+  background-color: #004ecc;
+}
+
+/* ======== Mensagem de erro ======== */
+.erro {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ======== Resultado da busca ======== */
+.resultado {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.resultado img {
+  width: 150px;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ======== Histórico ======== */
+.historico {
+  margin-top: 30px;
+}
+
+.historico ul {
+  list-style: none;
+  padding: 0;
+}
+
+.historico li {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
 }
